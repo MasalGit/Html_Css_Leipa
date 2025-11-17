@@ -1,0 +1,163 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #fff7e7;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  background-color: #d8bfa3;
+}
+
+.logo {
+  background-color: #b08968;
+  color: white;
+  padding: 1rem;
+  font-weight: 600;
+  flex: 1;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+nav {
+  flex: 2;
+  display: flex;
+  justify-content: flex-end;
+  background-color: #e6ccb2;
+}
+
+nav a {
+  color: black;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  display: block;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #c9a27d;
+}
+
+main {
+  background: linear-gradient(#e7d7c1, #fff9f3);
+  margin: 2rem auto;
+  max-width: 1000px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.home h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-img {
+  display: block;
+  margin: 20px auto;
+  width: 60%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.banner-img {
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.banner-img img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.product {
+  background-color: #f2e3cf;
+  padding: 1rem;
+  flex: 1;
+  text-align: left;
+}
+
+.product h3 {
+  font-weight: 600;
+}
+
+.product-img {
+  background-color: #b08968;
+  color: #fff7e7;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.product-img img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.contact-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 2rem;
+}
+
+.contact-info {
+  flex: 1;
+  text-align: left;
+}
+
+.map {
+  background-color: #b08968;
+  color: #fff7e7;
+  flex: 1;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 2rem;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+}
+
+.map-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
